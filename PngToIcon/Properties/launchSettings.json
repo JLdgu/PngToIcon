@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "PngToIcon": {
+      "commandName": "Project",
+      "commandLineArgs": "-i \"C:\\Temp\\phone.png\" -f blue -t orange"
+    },
+    "Display Help": {
+      "commandName": "Project",
+      "commandLineArgs": "--help"
+    }
+  }
+}
